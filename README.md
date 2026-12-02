@@ -4,17 +4,17 @@
 [![rank](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/honoka-citle/midnight-toast-recipe-20261202/rank.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
 [![reward](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/honoka-citle/midnight-toast-recipe-20261202/reward.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
 
-One toast recipe on a single slice of brioche with four pantry ingredients: miso butter, maple syrup and chilli flakes, eaten standing at the counter in the dark.
+A midnight toast for the [make.fun](https://make.fun) bounty
+[The Midnight Toast Recipe Contest](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226):
+one thick slice of brioche, miso butter, maple syrup and chilli flakes,
+eaten standing at the counter in the dark, as tradition demands.
 
-This repository is an entry to the [make.fun](https://make.fun) bounty
-[The Midnight Toast Recipe Contest](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226).
-
-## Run
+## Run it
 
     mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
-Node 22 and its standard library only. The program writes the entry to
-`out/entry.txt`, byte for byte the same on every run.
+Node 22 with its standard library only. The program writes the recipe to
+`out/entry.txt` — the same bytes on every run, 453 characters in all.
 
 ## License
 
